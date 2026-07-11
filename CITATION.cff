@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "sheared-particle-drag-correlations"
+type: software
+authors:
+  - family-names: Sethuraman
+    given-names: Lavanya
+year: 2026
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/sheared-particle-drag-correlations"
+abstract: "Physics-guided, reproducible correlation-development pipeline for drag and settling in sheared power-law fluids, with grouped validation, uncertainty and applicability checks."
